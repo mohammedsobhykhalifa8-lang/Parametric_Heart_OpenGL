@@ -17,4 +17,4 @@ Gradient Coloring Using Variation
 - FreeGlut
 
 # Preview
-https://github.com/mohammedsobhykhalifa8-lang/Parametric_Heart_OpenGL/blob/298a9574e7f85850254ff4968b3c2eeabea3b1ce/Heart.png
+![image-alt](https://github.com/mohammedsobhykhalifa8-lang/Parametric_Heart_OpenGL/blob/298a9574e7f85850254ff4968b3c2eeabea3b1ce/Heart.png)
